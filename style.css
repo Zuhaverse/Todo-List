@@ -1,0 +1,89 @@
+.list-group-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+body{
+  background-image: gra;
+  background-color: rgba(255, 233, 176, 0.176);
+  
+}
+.container{
+  text-align: center;
+  padding: 20px;
+  width: 700px;
+}
+
+.form-control{
+  border-radius: 25px;
+  height: 45px;
+  
+}
+
+#button-addon2{
+  
+  border-top-right-radius: 25px;
+  border-bottom-right-radius:25px ;
+  width: 90px;
+  font-weight: 600;
+  border: 1px solid #fdb21b;
+  color: #fdb21b;
+  background-color: #ffffff;
+}
+
+#button-addon2:hover{
+  background-color: #fdb21b;
+  color: #ffffff;
+}
+
+
+.form-check-input[type="checkbox"] {
+  appearance: none;       
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  width: 25px;
+  height: 25px;
+  border: 3px solid #ffb82a;
+  border-radius: 50%;     
+  outline: none;
+  cursor: pointer;
+  position: relative;
+}
+
+.form-check-input[type="checkbox"]:checked{
+  background-color: #fdb21b;
+}
+
+#task{
+  border-radius: 20px;
+  
+}
+
+#task-input{
+  border:1px solid #fdb21b;
+}
+
+.list-group-item{
+  font-size:large;
+  border-radius: 20px;
+  border: none;
+  margin: 2px;
+}
+
+.todo{
+  align-content: center;
+  background-image: linear-gradient(#ffab03, rgb(255, 209, 71));
+  border-bottom-left-radius:25px ;
+  border-bottom-right-radius:25px ;
+  text-align: center;
+  height: 100px;
+}
+
+.display-2{
+  color: #ffffff;
+  text-decoration: #ffffff;
+  padding-bottom: 20px;
+  text-shadow: 2px 2px 8px rgba(215, 214, 214, 0.5);
+}
